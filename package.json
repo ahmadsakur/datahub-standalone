@@ -1,0 +1,22 @@
+{
+  "name": "datahub-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.14.0",
+  "scripts": {
+    "start": "node datahub.config.js",
+    "dev": "node datahub.config.js"
+  },
+  "dependencies": {
+    "macaca-datahub": "^4.2.2"
+  },
+  "pnpm": {
+    "executionEnv": {
+      "nodeVersion": "18.20.4"
+    },
+    "onlyBuiltDependencies": [
+      "es5-ext",
+      "sqlite3"
+    ]
+  }
+}

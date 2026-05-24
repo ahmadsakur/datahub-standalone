@@ -1,0 +1,11 @@
+{
+  "protocol": "http",
+  "pathname": "user",
+  "method": "GET",
+  "projectUniqId": "fd51b4aa-0980-47b3-a312-a597462773f9",
+  "description": "get user info",
+  "currentScene": "success_response",
+  "proxyConfig": {},
+  "uniqId": "326618cf-6041-41a3-8543-adcc639d5b44",
+  "groupUniqId": "2f9a3162-efce-4a39-873a-cadf99320d11"
+}

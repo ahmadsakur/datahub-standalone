@@ -1,0 +1,17 @@
+{
+  "sceneName": "success_response",
+  "data": {
+    "status": 200,
+    "message": "User Fetched Successfully",
+    "data": {
+      "name": "User",
+      "email": "email@sample.com"
+    }
+  },
+  "interfaceUniqId": "326618cf-6041-41a3-8543-adcc639d5b44",
+  "contextConfig": {
+    "responseHeaders": {}
+  },
+  "uniqId": "9a2e7fe7-f594-4d22-97c1-c1626d0afbc6",
+  "format": "json"
+}

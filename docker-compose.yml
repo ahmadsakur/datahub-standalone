@@ -1,0 +1,9 @@
+services:
+  datahub:
+    build: .
+    container_name: macaca-datahub
+    ports:
+      - "5678:5678"
+    volumes:
+      - ./datahub-data:/app/datahub-data
+    restart: unless-stopped
